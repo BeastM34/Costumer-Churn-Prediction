@@ -1,0 +1,175 @@
+{
+  "model_selection_policy": "cv_roc_auc",
+  "selected_model": "gradient_boosting",
+  "selected_threshold": 0.33,
+  "threshold_selection_policy": "oof_f1_max",
+  "illustrative_business_costs": {
+    "illustrative_only": true,
+    "currency": "USD",
+    "false_negative_cost": 500.0,
+    "false_positive_cost": 50.0
+  },
+  "statistical_note": "OOF probabilities are generated on training folds using hyperparameters already chosen by training CV; therefore, OOF threshold metrics are training-only selection estimates and are not independent of hyperparameter tuning. The holdout test set provides the unbiased final evaluation.",
+  "models": [
+    {
+      "model_name": "logistic_regression",
+      "best_params": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": null,
+        "classifier__solver": "lbfgs"
+      },
+      "cv_metrics": {
+        "cv_roc_auc_mean": 0.845887,
+        "cv_roc_auc_std": 0.010956,
+        "cv_pr_auc_mean": 0.662764,
+        "cv_pr_auc_std": 0.013012,
+        "cv_f1_mean": 0.592725,
+        "cv_f1_std": 0.023659,
+        "cv_precision_mean": 0.666835,
+        "cv_precision_std": 0.022307,
+        "cv_recall_mean": 0.534448,
+        "cv_recall_std": 0.034068,
+        "cv_accuracy_mean": 0.805468,
+        "cv_accuracy_std": 0.008796
+      },
+      "cv_elapsed_seconds": 26.199,
+      "n_candidates": 8,
+      "n_fits": 40,
+      "selected_threshold": 0.35,
+      "oof_metrics_at_threshold": {
+        "threshold": 0.35,
+        "roc_auc": 0.845461,
+        "pr_auc": 0.659793,
+        "precision": 0.570818,
+        "recall": 0.714381,
+        "f1": 0.634581,
+        "f2": 0.680168,
+        "accuracy": 0.781683,
+        "true_negatives": 3336,
+        "false_positives": 803,
+        "false_negatives": 427,
+        "true_positives": 1068,
+        "confusion_matrix": [
+          [
+            3336,
+            803
+          ],
+          [
+            427,
+            1068
+          ]
+        ],
+        "total_cost": 253650.0,
+        "cost_per_customer": 45.0213
+      }
+    },
+    {
+      "model_name": "random_forest",
+      "best_params": {
+        "classifier__class_weight": null,
+        "classifier__max_depth": 6,
+        "classifier__min_samples_leaf": 3,
+        "classifier__min_samples_split": 2,
+        "classifier__n_estimators": 300
+      },
+      "cv_metrics": {
+        "cv_roc_auc_mean": 0.847523,
+        "cv_roc_auc_std": 0.009831,
+        "cv_pr_auc_mean": 0.663099,
+        "cv_pr_auc_std": 0.017914,
+        "cv_f1_mean": 0.546026,
+        "cv_f1_std": 0.013995,
+        "cv_precision_mean": 0.679947,
+        "cv_precision_std": 0.035975,
+        "cv_recall_mean": 0.457525,
+        "cv_recall_std": 0.0213,
+        "cv_accuracy_mean": 0.798191,
+        "cv_accuracy_std": 0.008544
+      },
+      "cv_elapsed_seconds": 176.322,
+      "n_candidates": 72,
+      "n_fits": 360,
+      "selected_threshold": 0.37,
+      "oof_metrics_at_threshold": {
+        "threshold": 0.37,
+        "roc_auc": 0.846473,
+        "pr_auc": 0.65873,
+        "precision": 0.576381,
+        "recall": 0.711706,
+        "f1": 0.636935,
+        "f2": 0.679785,
+        "accuracy": 0.7847,
+        "true_negatives": 3357,
+        "false_positives": 782,
+        "false_negatives": 431,
+        "true_positives": 1064,
+        "confusion_matrix": [
+          [
+            3357,
+            782
+          ],
+          [
+            431,
+            1064
+          ]
+        ],
+        "total_cost": 254600.0,
+        "cost_per_customer": 45.1899
+      }
+    },
+    {
+      "model_name": "gradient_boosting",
+      "best_params": {
+        "classifier__learning_rate": 0.05,
+        "classifier__max_depth": 3,
+        "classifier__min_samples_leaf": 3,
+        "classifier__n_estimators": 100,
+        "classifier__subsample": 0.8
+      },
+      "cv_metrics": {
+        "cv_roc_auc_mean": 0.849594,
+        "cv_roc_auc_std": 0.011366,
+        "cv_pr_auc_mean": 0.666658,
+        "cv_pr_auc_std": 0.017392,
+        "cv_f1_mean": 0.582391,
+        "cv_f1_std": 0.020788,
+        "cv_precision_mean": 0.675269,
+        "cv_precision_std": 0.024817,
+        "cv_recall_mean": 0.512375,
+        "cv_recall_std": 0.02321,
+        "cv_accuracy_mean": 0.805113,
+        "cv_accuracy_std": 0.009272
+      },
+      "cv_elapsed_seconds": 119.358,
+      "n_candidates": 32,
+      "n_fits": 160,
+      "selected_threshold": 0.33,
+      "oof_metrics_at_threshold": {
+        "threshold": 0.33,
+        "roc_auc": 0.848905,
+        "pr_auc": 0.663931,
+        "precision": 0.575066,
+        "recall": 0.725084,
+        "f1": 0.64142,
+        "f2": 0.689129,
+        "accuracy": 0.784878,
+        "true_negatives": 3338,
+        "false_positives": 801,
+        "false_negatives": 411,
+        "true_positives": 1084,
+        "confusion_matrix": [
+          [
+            3338,
+            801
+          ],
+          [
+            411,
+            1084
+          ]
+        ],
+        "total_cost": 245550.0,
+        "cost_per_customer": 43.5836
+      }
+    }
+  ]
+}

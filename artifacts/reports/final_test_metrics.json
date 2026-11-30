@@ -1,0 +1,39 @@
+{
+  "threshold": 0.33,
+  "roc_auc": 0.845493,
+  "pr_auc": 0.658571,
+  "precision": 0.566116,
+  "recall": 0.73262,
+  "f1": 0.638695,
+  "f2": 0.691919,
+  "accuracy": 0.779986,
+  "true_negatives": 825,
+  "false_positives": 210,
+  "false_negatives": 100,
+  "true_positives": 274,
+  "confusion_matrix": [
+    [
+      825,
+      210
+    ],
+    [
+      100,
+      274
+    ]
+  ],
+  "total_cost": 60500.0,
+  "cost_per_customer": 42.9383,
+  "model_name": "gradient_boosting",
+  "test_row_count": 1409,
+  "business_cost_assumptions": {
+    "illustrative_only": true,
+    "currency": "USD",
+    "false_negative_cost": 500.0,
+    "false_positive_cost": 50.0
+  },
+  "generated_plots": [
+    "roc_curve.png",
+    "pr_curve.png",
+    "confusion_matrix.png"
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "analysis_type": "Descriptive EDA (distinct from model-based feature importance)",
+  "eda_scope": "training_split_only",
+  "row_count": 5634,
+  "column_count": 21,
+  "dtypes": {
+    "customerID": "object",
+    "gender": "object",
+    "SeniorCitizen": "int64",
+    "Partner": "object",
+    "Dependents": "object",
+    "tenure": "int64",
+    "PhoneService": "object",
+    "MultipleLines": "object",
+    "InternetService": "object",
+    "OnlineSecurity": "object",
+    "OnlineBackup": "object",
+    "DeviceProtection": "object",
+    "TechSupport": "object",
+    "StreamingTV": "object",
+    "StreamingMovies": "object",
+    "Contract": "object",
+    "PaperlessBilling": "object",
+    "PaymentMethod": "object",
+    "MonthlyCharges": "float64",
+    "TotalCharges": "float64",
+    "Churn": "int64"
+  },
+  "missing_counts_cleaned": {
+    "customerID": 0,
+    "gender": 0,
+    "SeniorCitizen": 0,
+    "Partner": 0,
+    "Dependents": 0,
+    "tenure": 0,
+    "PhoneService": 0,
+    "MultipleLines": 0,
+    "InternetService": 0,
+    "OnlineSecurity": 0,
+    "OnlineBackup": 0,
+    "DeviceProtection": 0,
+    "TechSupport": 0,
+    "StreamingTV": 0,
+    "StreamingMovies": 0,
+    "Contract": 0,
+    "PaperlessBilling": 0,
+    "PaymentMethod": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 8,
+    "Churn": 0
+  },
+  "dataset_provenance": null,
+  "target_distribution": {
+    "0": {
+      "count": 4139,
+      "percentage": 73.46
+    },
+    "1": {
+      "count": 1495,
+      "percentage": 26.54
+    }
+  },
+  "numeric_summary": {
+    "SeniorCitizen": {
+      "count": 5634.0,
+      "mean": 0.1633,
+      "std": 0.3697,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "tenure": {
+      "count": 5634.0,
+      "mean": 32.4851,
+      "std": 24.5687,
+      "min": 0.0,
+      "25%": 9.0,
+      "50%": 29.0,
+      "75%": 55.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "count": 5634.0,
+      "mean": 64.93,
+      "std": 30.1381,
+      "min": 18.4,
+      "25%": 35.6625,
+      "50%": 70.5,
+      "75%": 90.0,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "count": 5626.0,
+      "mean": 2302.6043,
+      "std": 2279.1732,
+      "min": 18.85,
+      "25%": 407.275,
+      "50%": 1398.125,
+      "75%": 3838.6125,
+      "max": 8684.8
+    },
+    "Churn": {
+      "count": 5634.0,
+      "mean": 0.2654,
+      "std": 0.4416,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    }
+  },
+  "numeric_correlations": {
+    "SeniorCitizen": {
+      "SeniorCitizen": 1.0,
+      "tenure": 0.017,
+      "MonthlyCharges": 0.2204,
+      "TotalCharges": 0.1018,
+      "Churn": 0.1456
+    },
+    "tenure": {
+      "SeniorCitizen": 0.017,
+      "tenure": 1.0,
+      "MonthlyCharges": 0.2567,
+      "TotalCharges": 0.8294,
+      "Churn": -0.3456
+    },
+    "MonthlyCharges": {
+      "SeniorCitizen": 0.2204,
+      "tenure": 0.2567,
+      "MonthlyCharges": 1.0,
+      "TotalCharges": 0.654,
+      "Churn": 0.198
+    },
+    "TotalCharges": {
+      "SeniorCitizen": 0.1018,
+      "tenure": 0.8294,
+      "MonthlyCharges": 0.654,
+      "TotalCharges": 1.0,
+      "Churn": -0.1948
+    },
+    "Churn": {
+      "SeniorCitizen": 0.1456,
+      "tenure": -0.3456,
+      "MonthlyCharges": 0.198,
+      "TotalCharges": -0.1948,
+      "Churn": 1.0
+    }
+  },
+  "churn_by_contract": [
+    {
+      "Contract": "Month-to-month",
+      "total_customers": 3102,
+      "churn_count": 1326,
+      "retained_count": 1776,
+      "churn_rate_pct": 42.75
+    },
+    {
+      "Contract": "One year",
+      "total_customers": 1173,
+      "churn_count": 130,
+      "retained_count": 1043,
+      "churn_rate_pct": 11.08
+    },
+    {
+      "Contract": "Two year",
+      "total_customers": 1359,
+      "churn_count": 39,
+      "retained_count": 1320,
+      "churn_rate_pct": 2.87
+    }
+  ],
+  "churn_by_tenure_group": [
+    {
+      "tenure_group": "0-12m",
+      "total_customers": 1737,
+      "churn_count": 822,
+      "retained_count": 915,
+      "churn_rate_pct": 47.32
+    },
+    {
+      "tenure_group": "13-24m",
+      "total_customers": 818,
+      "churn_count": 234,
+      "retained_count": 584,
+      "churn_rate_pct": 28.61
+    },
+    {
+      "tenure_group": "25-48m",
+      "total_customers": 1290,
+      "churn_count": 261,
+      "retained_count": 1029,
+      "churn_rate_pct": 20.23
+    },
+    {
+      "tenure_group": "49-60m",
+      "total_customers": 658,
+      "churn_count": 101,
+      "retained_count": 557,
+      "churn_rate_pct": 15.35
+    },
+    {
+      "tenure_group": "61+m",
+      "total_customers": 1131,
+      "churn_count": 77,
+      "retained_count": 1054,
+      "churn_rate_pct": 6.81
+    }
+  ],
+  "churn_by_payment_method": [
+    {
+      "PaymentMethod": "Bank transfer (automatic)",
+      "total_customers": 1244,
+      "churn_count": 201,
+      "retained_count": 1043,
+      "churn_rate_pct": 16.16
+    },
+    {
+      "PaymentMethod": "Credit card (automatic)",
+      "total_customers": 1213,
+      "churn_count": 181,
+      "retained_count": 1032,
+      "churn_rate_pct": 14.92
+    },
+    {
+      "PaymentMethod": "Electronic check",
+      "total_customers": 1891,
+      "churn_count": 865,
+      "retained_count": 1026,
+      "churn_rate_pct": 45.74
+    },
+    {
+      "PaymentMethod": "Mailed check",
+      "total_customers": 1286,
+      "churn_count": 248,
+      "retained_count": 1038,
+      "churn_rate_pct": 19.28
+    }
+  ],
+  "categorical_distributions": {
+    "Contract": [
+      {
+        "Contract": "Month-to-month",
+        "total_customers": 3102,
+        "churn_count": 1326,
+        "retained_count": 1776,
+        "churn_rate_pct": 42.75
+      },
+      {
+        "Contract": "One year",
+        "total_customers": 1173,
+        "churn_count": 130,
+        "retained_count": 1043,
+        "churn_rate_pct": 11.08
+      },
+      {
+        "Contract": "Two year",
+        "total_customers": 1359,
+        "churn_count": 39,
+        "retained_count": 1320,
+        "churn_rate_pct": 2.87
+      }
+    ],
+    "InternetService": [
+      {
+        "InternetService": "DSL",
+        "total_customers": 1937,
+        "churn_count": 362,
+        "retained_count": 1575,
+        "churn_rate_pct": 18.69
+      },
+      {
+        "InternetService": "Fiber optic",
+        "total_customers": 2483,
+        "churn_count": 1045,
+        "retained_count": 1438,
+        "churn_rate_pct": 42.09
+      },
+      {
+        "InternetService": "No",
+        "total_customers": 1214,
+        "churn_count": 88,
+        "retained_count": 1126,
+        "churn_rate_pct": 7.25
+      }
+    ],
+    "PaymentMethod": [
+      {
+        "PaymentMethod": "Bank transfer (automatic)",
+        "total_customers": 1244,
+        "churn_count": 201,
+        "retained_count": 1043,
+        "churn_rate_pct": 16.16
+      },
+      {
+        "PaymentMethod": "Credit card (automatic)",
+        "total_customers": 1213,
+        "churn_count": 181,
+        "retained_count": 1032,
+        "churn_rate_pct": 14.92
+      },
+      {
+        "PaymentMethod": "Electronic check",
+        "total_customers": 1891,
+        "churn_count": 865,
+        "retained_count": 1026,
+        "churn_rate_pct": 45.74
+      },
+      {
+        "PaymentMethod": "Mailed check",
+        "total_customers": 1286,
+        "churn_count": 248,
+        "retained_count": 1038,
+        "churn_rate_pct": 19.28
+      }
+    ],
+    "PaperlessBilling": [
+      {
+        "PaperlessBilling": "No",
+        "total_customers": 2303,
+        "churn_count": 369,
+        "retained_count": 1934,
+        "churn_rate_pct": 16.02
+      },
+      {
+        "PaperlessBilling": "Yes",
+        "total_customers": 3331,
+        "churn_count": 1126,
+        "retained_count": 2205,
+        "churn_rate_pct": 33.8
+      }
+    ],
+    "OnlineSecurity": [
+      {
+        "OnlineSecurity": "No",
+        "total_customers": 2797,
+        "churn_count": 1173,
+        "retained_count": 1624,
+        "churn_rate_pct": 41.94
+      },
+      {
+        "OnlineSecurity": "No internet service",
+        "total_customers": 1214,
+        "churn_count": 88,
+        "retained_count": 1126,
+        "churn_rate_pct": 7.25
+      },
+      {
+        "OnlineSecurity": "Yes",
+        "total_customers": 1623,
+        "churn_count": 234,
+        "retained_count": 1389,
+        "churn_rate_pct": 14.42
+      }
+    ],
+    "TechSupport": [
+      {
+        "TechSupport": "No",
+        "total_customers": 2771,
+        "churn_count": 1157,
+        "retained_count": 1614,
+        "churn_rate_pct": 41.75
+      },
+      {
+        "TechSupport": "No internet service",
+        "total_customers": 1214,
+        "churn_count": 88,
+        "retained_count": 1126,
+        "churn_rate_pct": 7.25
+      },
+      {
+        "TechSupport": "Yes",
+        "total_customers": 1649,
+        "churn_count": 250,
+        "retained_count": 1399,
+        "churn_rate_pct": 15.16
+      }
+    ],
+    "Partner": [
+      {
+        "Partner": "No",
+        "total_customers": 2905,
+        "churn_count": 952,
+        "retained_count": 1953,
+        "churn_rate_pct": 32.77
+      },
+      {
+        "Partner": "Yes",
+        "total_customers": 2729,
+        "churn_count": 543,
+        "retained_count": 2186,
+        "churn_rate_pct": 19.9
+      }
+    ],
+    "Dependents": [
+      {
+        "Dependents": "No",
+        "total_customers": 3955,
+        "churn_count": 1240,
+        "retained_count": 2715,
+        "churn_rate_pct": 31.35
+      },
+      {
+        "Dependents": "Yes",
+        "total_customers": 1679,
+        "churn_count": 255,
+        "retained_count": 1424,
+        "churn_rate_pct": 15.19
+      }
+    ]
+  },
+  "generated_plots": [
+    "churn_distribution.png",
+    "churn_by_contract.png",
+    "churn_by_tenure_group.png",
+    "churn_by_payment_method.png",
+    "monthly_charges_distribution.png",
+    "numeric_correlation.png",
+    "categorical_distributions.png"
+  ]
+}
